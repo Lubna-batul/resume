@@ -14,6 +14,9 @@ on:
 
 permissions:
   contents: write
+concurrency:
+  group: resume-generation
+  cancel-in-progress: true
 
 jobs:
   generate-resume:
@@ -22,6 +25,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Install Pandoc
         run: |
