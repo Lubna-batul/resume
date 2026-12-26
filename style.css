@@ -1,418 +1,356 @@
 
-/* =====================================
-   LUBNA BATUL - RESUME
-   Reference PDF Design
-   ===================================== */
-
-@import url("https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-roman.css");
+/* =========================================
+   LUBNA BATUL — PROFESSIONAL A4 RESUME
+   Reference: Uploaded PDF
+   ========================================= */
 
 /* RESET */
 * {
-    box-sizing: border-box;
     margin: 0;
     padding: 0;
+    box-sizing: border-box;
 }
 
-/* PAGE */
+html {
+    font-size: 10px;
+}
+
 body {
-    background: #eeeeee;
-    color: #000000;
-    font-family: "Latin Modern Roman", "Times New Roman", serif;
-    font-size: 9pt;
-    line-height: 1.08;
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 8.5pt;
+    line-height: 1.18;
+    color: #111;
+    background: #fff;
 }
 
-/* A4 DOCUMENT */
+/* A4 PAGE */
+@page {
+    size: A4;
+    margin: 9mm 12mm;
+}
+
 .resume {
-    width: 210mm;
-    min-height: 297mm;
-    margin: 20px auto;
-    padding: 4mm;
-    background: #ffffff;
-    color: #000000;
-    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0;
+    background: #fff;
 }
 
-/* =====================================
+/* =========================================
    HEADER
-   ===================================== */
+   ========================================= */
 
 .resume-header {
     text-align: center;
-    margin-bottom: 9pt;
+    margin-bottom: 12px;
 }
 
 .resume-name {
     font-size: 12pt;
     font-weight: bold;
-    line-height: 1.05;
-    margin-bottom: 1pt;
+    line-height: 1.15;
+    margin-bottom: 3px;
 }
 
 .resume-title {
     font-size: 9pt;
     font-weight: bold;
-    line-height: 1.05;
-    margin-bottom: 3pt;
+    line-height: 1.15;
+    margin-bottom: 3px;
 }
 
-.resume-contact {
-    font-size: 8pt;
-    line-height: 1.1;
-    margin-bottom: 1pt;
-}
-
+.resume-contact,
 .resume-links {
     font-size: 8pt;
-    line-height: 1.1;
+    line-height: 1.3;
+    margin-bottom: 2px;
 }
 
 .resume-header a {
-    color: #000000;
+    color: #111;
     text-decoration: none;
 }
 
-/* =====================================
+/* =========================================
    SECTIONS
-   ===================================== */
+   ========================================= */
 
 .section {
-    margin-top: 3pt;
-    margin-bottom: 0;
+    margin-bottom: 9px;
+    padding: 0;
+    break-inside: auto;
 }
 
-/* Supports both old and new HTML class names */
 .section-title,
 .section-heading {
-    display: block;
     font-size: 9pt;
     font-weight: bold;
-    line-height: 1.1;
-    margin: 0 0 2pt;
-    padding: 0;
-    border-bottom: 0.6pt solid #555555;
-    padding-bottom: 1pt;
+    line-height: 1.2;
+    margin-bottom: 4px;
+    padding-bottom: 2px;
+    border-bottom: 0.6px solid #222;
 }
 
-/* =====================================
+/* =========================================
    PROFESSIONAL SUMMARY
-   ===================================== */
+   ========================================= */
 
 .summary {
-    font-size: 9pt;
-    line-height: 1.08;
+    font-size: 8pt;
+    line-height: 1.28;
     text-align: justify;
     margin: 0;
 }
 
-/* =====================================
+/* =========================================
    SOFT SKILLS
-   ===================================== */
+   ========================================= */
 
 .soft-skills {
-    font-size: 9pt;
-    line-height: 1.08;
-    margin: 0;
+    font-size: 8pt;
+    line-height: 1.25;
+    text-align: justify;
 }
 
-/* =====================================
+/* =========================================
    TECHNICAL SKILLS
-   ===================================== */
+   ========================================= */
 
 .skills-list {
     list-style: none;
-    margin: 0;
     padding: 0;
-    font-size: 9pt;
-    line-height: 1.08;
+    margin: 0;
 }
 
 .skills-list li {
-    margin: 0;
-    padding: 0;
+    font-size: 8pt;
+    line-height: 1.25;
+    margin-bottom: 2px;
+    padding-left: 0;
 }
 
 .skills-list strong {
     font-weight: bold;
 }
 
-/* =====================================
+/* =========================================
    INTERNSHIP EXPERIENCE
-   ===================================== */
+   ========================================= */
 
 .experience-item {
-    margin: 0;
+    margin-bottom: 5px;
+    break-inside: avoid;
 }
 
 .experience-role {
-    font-size: 9pt;
+    font-size: 8.5pt;
     font-weight: bold;
-    line-height: 1.1;
-    margin: 0;
+    line-height: 1.2;
+    margin-bottom: 2px;
 }
 
 .experience-details {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
+    gap: 10px;
     font-size: 8pt;
-    line-height: 1.1;
-    margin-bottom: 2pt;
+    line-height: 1.2;
+    margin-bottom: 3px;
 }
 
-.experience-company {
-    text-align: left;
+.experience-details span {
+    display: inline-block;
 }
 
-.experience-date {
+.experience-details span:first-child {
+    font-weight: bold;
+}
+
+.experience-details span:last-child {
     text-align: right;
     white-space: nowrap;
 }
 
-/* =====================================
+/* Supports the misspelled classes in your HTML */
+.expeience-company,
+.expeience-date {
+    font-size: 8pt;
+}
+
+/* =========================================
    PROJECTS
-   ===================================== */
+   ========================================= */
 
 .project {
-    margin: 0 0 2pt;
-    padding: 0;
+    margin-bottom: 6px;
+    break-inside: avoid;
 }
 
 .project-name {
-    font-size: 9pt;
+    font-size: 8.5pt;
     font-weight: bold;
-    line-height: 1.1;
-    margin: 0;
+    line-height: 1.2;
+    margin-bottom: 2px;
 }
 
 .project-tech {
-    font-size: 8pt;
+    font-size: 7.8pt;
     font-style: italic;
-    line-height: 1.1;
-    margin: 0 0 1pt;
+    line-height: 1.2;
+    margin-bottom: 3px;
 }
 
-/* DASH BULLETS */
-.project-description,
-.proect-description {
-    list-style: none;
+.project-description {
+    padding-left: 17px;
     margin: 0;
-    padding: 0;
+    list-style-type: disc;
 }
 
-.project-description li,
-.proect-description li {
-    position: relative;
-    padding-left: 12pt;
-    font-size: 9pt;
-    line-height: 1.08;
-    margin: 0;
+.project-description li {
+    font-size: 8pt;
+    line-height: 1.22;
+    margin-bottom: 2px;
+    padding-left: 0;
+    text-align: justify;
 }
 
-.project-description li::before,
-.proect-description li::before {
-    content: "–";
-    position: absolute;
-    left: 3pt;
-}
-
-/* =====================================
+/* =========================================
    EDUCATION
-   ===================================== */
+   ========================================= */
 
 .education-item {
-    margin: 0 0 2pt;
+    margin-bottom: 5px;
+    break-inside: avoid;
 }
 
 .education-degree {
-    font-size: 9pt;
+    font-size: 8.5pt;
     font-weight: bold;
-    line-height: 1.1;
-    margin: 0;
+    line-height: 1.2;
+    margin-bottom: 2px;
 }
 
 .education-details {
-    display: grid;
-    grid-template-columns: 1fr auto auto;
-    column-gap: 12pt;
+    display: flex;
+    justify-content: space-between;
     align-items: baseline;
+    gap: 8px;
     font-size: 8pt;
-    line-height: 1.1;
+    line-height: 1.2;
 }
 
 .education-institution {
-    text-align: left;
+    flex: 1;
 }
 
-.education-year {
-    text-align: center;
+.education-year,
+.education-grade {
     white-space: nowrap;
-}
-
-.education-grade,
-.eduaction-grade {
     text-align: right;
-    white-space: nowrap;
 }
 
-/* =====================================
+/* =========================================
    ACHIEVEMENTS
-   ===================================== */
+   ========================================= */
 
 .achievements-list {
-    list-style: disc;
-    padding-left: 12pt;
+    padding-left: 17px;
     margin: 0;
-    font-size: 9pt;
-    line-height: 1.12;
+    list-style-type: disc;
 }
 
 .achievements-list li {
-    margin: 0;
-    padding: 0;
+    font-size: 8pt;
+    line-height: 1.25;
+    margin-bottom: 2px;
 }
 
-/* =====================================
-   LINKS
-   ===================================== */
+/* =========================================
+   GENERAL FORMATTING
+   ========================================= */
 
 a {
-    color: #000000;
-    text-decoration: none;
+    color: inherit;
 }
 
-a:hover {
-    text-decoration: underline;
+strong {
+    font-weight: bold;
 }
 
-/* =====================================
-   RESPONSIVE VIEW
-   ===================================== */
-
-@media screen and (max-width: 760px) {
-    .resume {
-        width: 100%;
-        min-height: 0;
-        margin: 0;
-        padding: 18px 14px;
-        box-shadow: none;
-    }
-
-    .education-details {
-        column-gap: 5pt;
-    }
+h1, h2, h3, p, ul {
+    overflow-wrap: break-word;
 }
 
-/* =====================================
-   PRINT / PDF
-   ===================================== */
-
-@page {
-    size: A4 portrait;
-    margin: 0;
-}
+/* =========================================
+   PRINT — EXACT A4 OUTPUT
+   ========================================= */
 
 @media print {
+
     html,
     body {
-        width: 210mm;
+        width: 100%;
+        height: auto;
         margin: 0;
         padding: 0;
-        background: #ffffff;
-        print-color-adjust: exact;
+        background: #fff;
         -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .resume {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+    }
+
+    .resume-header {
+        margin-top: 0;
+    }
+
+    .section {
+        margin-bottom: 9px;
+    }
+
+    .project,
+    .experience-item,
+    .education-item {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    a {
+        color: #111;
+        text-decoration: none;
+    }
+}
+
+/* =========================================
+   SCREEN PREVIEW
+   ========================================= */
+
+@media screen {
+
+    body {
+        padding: 15px 0;
+        background: #e9e9e9;
     }
 
     .resume {
         width: 210mm;
         min-height: 297mm;
-        margin: 0;
-        padding: 4mm;
-        box-shadow: none;
-    }
-
-    a {
-        color: #000000;
-        text-decoration: none;
+        padding: 9mm 12mm;
+        margin: 0 auto;
+        background: #fff;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
     }
 }
-
-
-/* =====================================
-   CLEAN & BREATHABLE RESUME SPACING
-   Content and typography unchanged
-   ===================================== */
-
-/* Space between major sections */
-.resume .section {
-    margin-top: 6pt;
-    margin-bottom: 0;
-}
-
-/* Space below section headings */
-.resume .section-heading,
-.resume .section-title {
-    margin-bottom: 4pt;
-    padding-bottom: 2pt;
-}
-
-/* Comfortable paragraph spacing */
-.resume .summary,
-.resume .soft-skills {
-    line-height: 1.18;
-    margin-bottom: 3pt;
-}
-
-/* Technical skills: slight separation */
-.resume .skills-list {
-    line-height: 1.16;
-}
-
-.resume .skills-list li {
-    margin-bottom: 1.5pt;
-}
-
-/* Space after internship role and company/date */
-.resume .experience-role {
-    margin-bottom: 2pt;
-}
-
-.resume .experience-details {
-    margin-bottom: 4pt;
-}
-
-/* Space between internship bullet points */
-.resume .project-description li {
-    line-height: 1.17;
-    margin-bottom: 2.5pt;
-}
-
-/* Space between individual projects */
-.resume .project {
-    margin-bottom: 5pt;
-}
-
-/* Space after project technology subtitle */
-.resume .project-tech {
-    line-height: 1.15;
-    margin-bottom: 3pt;
-}
-
-/* Space between education entries */
-.resume .education-item {
-    margin-bottom: 4pt;
-}
-
-/* Space between achievement points */
-.resume .achievements-list {
-    line-height: 1.18;
-}
-
-.resume .achievements-list li {
-    margin-bottom: 2pt;
-}
-
-/* Slightly more breathing room in header */
-.resume .resume-header {
-    margin-bottom: 11pt;
+/* Slight spacing after subtopic headings */
+.experience-role,
+.project-name,
+.education-degree {
+    margin-bottom: 4px;
 }
