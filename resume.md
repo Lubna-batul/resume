@@ -1,11 +1,16 @@
 
 # Lubna Batul
+
 **Software Engineer**
 
 Chennai, India | +91-9551373004 | mail@lubnabatul.com
 
-[LinkedIn](https://www.linkedin.com/in/lubnabatul/) | [GitHub](https://github.com/Lubna-batul) | [HackerRank](https://www.hackerrank.com/profile/lubnabatul) | [Portfolio](https://lubnabatul.com)
+[LinkedIn](https://www.linkedin.com/in/lubnabatul/) |
+[GitHub](https://github.com/Lubna-batul) |
+[HackerRank](https://www.hackerrank.com/profile/lubnabatul) |
+[Portfolio](https://lubnabatul.com)
 
+---
 
 ## Professional Summary
 
@@ -52,8 +57,8 @@ Adaptability, Event Management, Team Leadership, Communication, Presentation Ski
 **Python, Gemini API, Multi-Agent Systems, Prompt Engineering, AI Vision, NLP**
 
 - Developed an AI-powered insurance claim verification system to automate claim assessment using multimodal AI (vision and text).
-- Designed and implemented five specialized agentsClaim Extraction, Image Analysis, Evidence Matching, Business Rules, and Decisioncoordinated through an orchestration layer.
-- Evaluated the system using 120 synthetic test cases, achieving 78.3% fixture-based accuracy, and identified duplicate-claim approval and missing-evidence handling issues for further improvement
+- Designed and implemented five specialized agents: Claim Extraction, Image Analysis, Evidence Matching, Business Rules, and Decision, coordinated through an orchestration layer.
+- Evaluated the system using 120 synthetic test cases, achieving 78.3% fixture-based accuracy, and identified duplicate-claim approval and missing-evidence handling issues for further improvement.
 
 ### ChatGuard– AI-Based Content Moderation System (Ongoing)
 

@@ -1,10 +1,12 @@
 
-name: Generate Resume PDF
+name: Generate Resume HTML and PDF
 
 on:
   push:
+    branches:
+      - main
     paths:
-      - 'resume.html'
+      - 'resume.md'
       - 'style.css'
       - '.github/workflows/ci.yaml'
 
@@ -14,12 +16,27 @@ permissions:
   contents: write
 
 jobs:
-  generate-pdf:
+  generate-resume:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Install Pandoc
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y pandoc
+
+      - name: Convert Markdown to HTML
+        run: |
+          pandoc resume.md \
+            --from=markdown+raw_html \
+            --to=html5 \
+            --standalone \
+            --metadata title="Lubna Batul | Resume" \
+            --css=style.css \
+            --output=resume.html
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
@@ -32,7 +49,7 @@ jobs:
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
 
-      - name: Generate resume PDF
+      - name: Generate PDF
         run: |
           node <<'NODE'
           const { chromium } = require('playwright');
@@ -68,8 +85,8 @@ jobs:
           });
           NODE
 
-      - name: Commit updated PDF
+      - name: Commit generated files
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
-          commit_message: "Automatically update resume PDF"
-          file_pattern: resume.pdf
+          commit_message: "Automatically generate resume HTML and PDF"
+          file_pattern: resume.html resume.pdf
